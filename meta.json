@@ -1,0 +1,20 @@
+{
+  "scope": "flow",
+  "today": { "text": "every install sees the same five welcome cards, with the ring sizer fifth, then one paywall headed Save money and time", "source": "audit_frames" },
+  "prices": { "weekly": "€9.99", "yearly": "€69.99", "yearly_per_week": "€1.35", "trial": "3 days", "source": "their paywall and Apple's purchase sheet, EU storefront, recorded 4 December 2026" },
+  "asks": [],
+  "paywall": { "headline": "Save money and time", "uses_answers": false },
+  "rebuild": "one question with their own four photos picks what the install measures first, they take that measurement, and the paywall headline names it",
+  "flows": [
+    { "channel": "Meta", "headline": "Find your Ring Size Easily", "paywall_opens_on": "Your size is US 6½. Get every ring right.", "note": "Find my ring size arrives ticked from the ad" },
+    { "channel": "Meta", "headline": "Make Sure Everything Fits", "paywall_opens_on": "Know it fits before you buy it", "note": "Check that it fits arrives ticked from the ad" },
+    { "channel": "App Store", "headline": "What do you want to measure first?", "paywall_opens_on": "Measure every room like this one", "note": "the question decides" }
+  ],
+  "ideas": [
+    { "n": 1, "title": "Ask what they came to measure, and start there", "screen": "Measure what?", "outcome": "CR +8–20%" },
+    { "n": 2, "title": "Let them take one measurement before the paywall", "screen": "Try it", "outcome": "CR +10–20%" },
+    { "n": 3, "title": "Put their measurement in the paywall headline", "screen": "Paywall", "outcome": "CR +15–20%" },
+    { "n": 4, "title": "Show your 4.3 stars next to the plans", "screen": "Paywall", "outcome": "CR +10–15%" },
+    { "n": 5, "title": "Make the wait read their measurement back", "screen": "Saved", "outcome": "CR +10–15%" }
+  ]
+}
